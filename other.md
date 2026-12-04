@@ -2,7 +2,7 @@
 
 make sure to drink water and get some movement in every day!
 
-it's soooooo <u>IMPORTANT</u>.
+it's sooooo <ins>IMPORTANT</ins>.
 
 a little about me:
 - love chipotle
